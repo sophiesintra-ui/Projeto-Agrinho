@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, futuro sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="toolbar">
+        <div class="accessibility-controls">
+            <button id="btn-theme" onclick="toggleTheme()">🌓 Modo Escuro</button>
+            <button onclick="changeFontSize(1)">A+</button>
+            <button onclick="changeFontSize(-1)">A-</button>
+            <button id="btn-tts" onclick="toggleTTS()">🔊 Ouvir Texto</button>
+        </div>
+        <div class="language-controls">
+            <button onclick="changeLanguage('pt')">PT</button>
+            <button onclick="changeLanguage('en')">EN</button>
+            <button onclick="changeLanguage('es')">ES</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <article>
+            <h1 id="main-title">Meio Ambiente e Tecnologia: parceria inovadora</h1>
+            <div id="content-text">
+                <p>Agro Forte é um conceito de agricultura sustentável, que une alta produção, tecnologia e preservação do meio ambiente.</p>
+                <p>Alguns exemplos de tecnologia são: sistemas de irrigação inteligentes, drones de monitoramento e máquinas autônomas. Essas inovações auxiliam os produtores a crescerem e, ao mesmo tempo, podem ajudar a proteger a natureza ao redor.</p>
+                <p>A proteção dos recursos hídricos, da fauna e da flora, do solo e da vegetação nativa é essencial para que a produção dos alimentos seja bem sucedida e, o meio ambiente, preservado. O uso de agrotóxicos menos agressivos e utilização de fontes renováveis de energia também são necessários para manter o equilíbrio.</p>
+                <p>Os alimentos se tornam mais naturais e seguros para o consumo, o solo se mantém fértil, o consumo de energia gera menos danos ambientais e, a água, permanece própria para uso. Todos são beneficiados, desde o produtor até os consumidores.</p>
+            </div>
+        </article>
+
+        <hr>
+
+        <section id="quiz-section">
+            <h2 id="quiz-title">Questionário</h2>
+            <form id="quiz-form">
+                <div id="questions-container"></div>
+                <button type="button" id="btn-submit" onclick="evaluateQuiz()">Enviar Respostas</button>
+            </form>
+            <div id="result-container" class="hidden">
+                <p id="result-summary"></p>
+                <button onclick="resetQuiz()" id="btn-retry">Tentar novamente</button>
+            </div>
+        </section>
+    </main>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
