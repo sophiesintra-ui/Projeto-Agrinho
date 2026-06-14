@@ -1,0 +1,108 @@
+/* Variáveis de Cores (Paleta Verde Claro e Branco) */
+:root {
+    --bg-color: #f4f9f4;
+    --card-bg: #ffffff;
+    --text-color: #2c3e2e;
+    --primary-color: #4caf50;
+    --primary-hover: #45a049;
+    --accent-color: #e8f5e9;
+    --border-color: #c8e6c9;
+}
+
+[data-theme="dark"] {
+    --bg-color: #121b13;
+    --card-bg: #1e2b20;
+    --text-color: #e8f5e9;
+    --primary-color: #66bb6a;
+    --primary-hover: #81c784;
+    --accent-color: #2e4231;
+    --border-color: #388e3c;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s, color 0.3s;
+    line-height: 1.6;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--card-bg);
+    padding: 10px 20px;
+    border-bottom: 2px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+button {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    padding: 8px 12px;
+    margin: 2px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+h1 {
+    color: var(--primary-color);
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: var(--border-color);
+    margin: 30px 0;
+}
+
+.question-block {
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 6px;
+    background-color: var(--bg-color);
+}
+
+.options-label {
+    display: block;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+.feedback {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.correct { color: #2e7d32; }
+.incorrect { color: #c62828; }
+.hidden { display: none; }
+
+#btn-submit {
+    background-color: var(--primary-color);
+    color: white;
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+}
